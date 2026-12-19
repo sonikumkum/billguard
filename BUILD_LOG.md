@@ -21,3 +21,12 @@
 **Learned:** Vitest 5 required `@types/node@^22` instead of the default `@types/node@20` installed by `create-next-app`.
 **Stuck on:** Getting replies from people who actively pay for LLM APIs and can share approximate spend ranges.
 **Tomorrow:** Add official pricing sources (`PRICING_SOURCES.md`), model tiers (`MODEL_TIERS.md`), and build the deterministic cost engine with unit tests.
+
+## Day 4
+2026-12-19
+**Hours worked:** 2
+**Shipped today:** Added model catalog (`src/lib/models.ts`), deterministic cost engine (`src/lib/costEngine.ts`) with sequential lever application (downgrade, caching, batch, routing, 20% Meterline discount), and 6 Vitest unit tests (`src/lib/costEngine.test.ts`).
+**Learned:** Applying levers sequentially on the recommended model prevents double-counting caching or batch savings from the replaced model.
+**Stuck on:** Waiting on final customer interview replies.
+**Tomorrow:** Build the workload input form, plain-English AI intake endpoint with Zod validation + fallback, and add LLM schema validation tests.
+'@ | Add-Content -Path "BUILD_LOG.md" -Encoding utf8
