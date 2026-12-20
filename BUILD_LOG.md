@@ -29,4 +29,11 @@
 **Learned:** Applying levers sequentially on the recommended model prevents double-counting caching or batch savings from the replaced model.
 **Stuck on:** Waiting on final customer interview replies.
 **Tomorrow:** Build the workload input form, plain-English AI intake endpoint with Zod validation + fallback, and add LLM schema validation tests.
-'@ | Add-Content -Path "BUILD_LOG.md" -Encoding utf8
+
+## Day 5
+2026-12-20
+**Hours worked:** 2
+**Shipped today:** Added Zod schema validation for plain-English LLM intake (`src/lib/intakeSchema.ts`), 3 intake validation unit tests (`src/lib/intakeSchema.test.ts`), the rate-limited `/api/intake` route with a $5/day spend cap and graceful fallback, and `PROMPTS.md`.
+**Learned:** Locking `modelId` to a strict Zod enum prevents hallucinated model names from ever reaching the deterministic cost engine.
+**Stuck on:** Still waiting on one more customer conversation reply to finish all 3 interviews.
+**Tomorrow:** Build the workload input form, results page with Recharts breakdown, lead capture, shareable URL/OG image, deploy on Vercel, and finish entrepreneurial Markdown docs.
