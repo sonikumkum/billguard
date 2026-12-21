@@ -24,7 +24,7 @@
 
 ## Day 4
 2026-12-19
-**Hours worked:** 2
+**Hours worked:** 1
 **Shipped today:** Added model catalog (`src/lib/models.ts`), deterministic cost engine (`src/lib/costEngine.ts`) with sequential lever application (downgrade, caching, batch, routing, 20% Meterline discount), and 6 Vitest unit tests (`src/lib/costEngine.test.ts`).
 **Learned:** Applying levers sequentially on the recommended model prevents double-counting caching or batch savings from the replaced model.
 **Stuck on:** Waiting on final customer interview replies.
@@ -32,8 +32,17 @@
 
 ## Day 5
 2026-12-20
-**Hours worked:** 2
+**Hours worked:** 1
 **Shipped today:** Added Zod schema validation for plain-English LLM intake (`src/lib/intakeSchema.ts`), 3 intake validation unit tests (`src/lib/intakeSchema.test.ts`), the rate-limited `/api/intake` route with a $5/day spend cap and graceful fallback, and `PROMPTS.md`.
 **Learned:** Locking `modelId` to a strict Zod enum prevents hallucinated model names from ever reaching the deterministic cost engine.
 **Stuck on:** Still waiting on one more customer conversation reply to finish all 3 interviews.
 **Tomorrow:** Build the workload input form, results page with Recharts breakdown, lead capture, shareable URL/OG image, deploy on Vercel, and finish entrepreneurial Markdown docs.
+
+
+## Day 6
+2026-12-21
+**Hours worked:** 2
+**Shipped today:** Built the main BillGuard frontend (`src/app/page.tsx`) with plain-English AI intake, multi-line workload editor, Recharts sequential savings breakdown, shareable URLs (`?w=`), `localStorage` persistence, and Meterline lead capture CTA.
+**Learned:** Encoding workload state in the URL query string makes sharing reports instantaneous without needing a backend database.
+**Stuck on:** Finalizing customer conversation notes for `CUSTOMER_CONVERSATIONS.md`.
+**Tomorrow:** Polish docs (`README.md`, `GTM.md`, `CUSTOMER_CONVERSATIONS.md`), run final smoke checks on Vercel, and submit.
