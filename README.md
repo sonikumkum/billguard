@@ -3,7 +3,7 @@
 BillGuard helps engineering and product teams estimate how much they can reduce their monthly LLM spend across 6 major providers (**OpenAI, Anthropic, Google, Mistral, DeepSeek, Groq**) using transparent, deterministic math—no black-box AI calculations and no double-counting.
 
 ## Live Demo
-- **Production URL:** `https://billguard.vercel.app` *(replace with your actual Vercel URL after deploy)*
+- **Production URL:** `https://billguard-olive.vercel.app/` 
 - **Repository:** `https://github.com/sonikumkum/billguard`
 
 ## Key Features
